@@ -1,0 +1,7 @@
+{
+  "name": "Copy of VoxPal - Conversational AI",
+  "description": "A friendly AI companion you can talk to. Features real-time text-to-speech conversations using Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
